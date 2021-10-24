@@ -1,14 +1,14 @@
-The Manage folder section can be accessed from the tab bar located at the bottom of the app. It allows you to do the following:
+The `Manage folders` section can be accessed from the tab bar located at the bottom of the app. It allows you to do the following:
 
 View folders in different storage mediums
 -----------------------------------------
-The default view of the Manage folder section displays all the available storage mediums in your device - each of them categorised separately for easier access. It displays internal storage, memory cards, virtual disks, etc.
+The default view of the `Manage folders` section displays all the available storage mediums in your device - each of them categorised separately for easier access. It displays internal storage, memory cards, virtual disks, etc.
 
 
 Add a root folder
 -----------------
 Adding a root folder is somewhat similar to bookmarking a folder. It allows you to let ARK Navigator know the folders you are interested in, and the app scans the selected folders and displays their contents to you. 
-You can add a root folder by opening the Manage folders section and pressing the Plus (+) button located at the bottom right corner of the screen.
+You can add a root folder by opening the `Manage folders` section and pressing the Plus (+) button located at the bottom right corner of the screen.
 
 Add a favorite folder
 ---------------------
