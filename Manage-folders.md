@@ -7,8 +7,9 @@ The default view of the `Manage folders` section displays all the available stor
 
 Add a root folder
 -----------------
-Adding a root folder is somewhat similar to bookmarking a folder. It allows you to let ARK Navigator know the folders you are interested in, and the app scans the selected folders and displays their contents to you. 
-You can add a root folder by opening the `Manage folders` section and pressing the Plus (+) button located at the bottom right corner of the screen.
+Root folders are places in filesystem where the app stores tags data. You can backup these folders or synchronize using an app like [Syncthing](https://syncthing.net/) — opening these folders in ARK Navigator on other devices will result in the same tags  
+Adding put on your data. Root folders also serve the purpose of bookmarking places of interest and getting rid of system folders and random apps data. ARK Navigator scans root folders and displays their contents to you. The app also uses content-addressing, all tags data refers to resources by id, not by path. This means that you can move your files inside a root without losing tags attached to them.
+In order to add a root folder, just open the `Manage folders` section and press the Plus (+) button located at the bottom right corner of the screen.
 
 Add a favorite folder
 ---------------------
