@@ -25,7 +25,7 @@ In short, the app works this way - Bookmark the relevant folders, add tags to th
 
 **Bookmark folders:** To bookmark a folder, press the plus (+) button located on the right side of the app, navigate to the folder you wish to bookmark, and press the “Add root” button. Folders added this way will be listed in the “Manage Folders'' view as Root folders. Subfolders in the root folders can be bookmarked/favorited again for easier access. To do that, open “Manage Folders”, press the plus (+) button next to the relevant root folder, navigate to a subfolder, and press the “Favorite” button. Subfolders favorited like this are listed when you expand the Root folders.
 
-**View the contents of root/favorite folder:** To view the contents of a root/favorite button, press the compass button located next to it under the “Manage Folders” section.
+**View the contents of root/favorite folder:** To view the contents of a root/favorite folder, press the compass button located next to it under the “Manage Folders” section.
 
 **Add tags to an item:** To add tags to an item, open the item by tapping on it, press the pen icon, and jot down the tags that you find relevant to the item.
 
