@@ -13,7 +13,7 @@ In order to add a root folder, just open the `Manage folders` section and press 
 
 Add a favorite folder
 ---------------------
-Adding a favorite folder is also similar to bookmarking a folder. It allows you to easily access the contents of a folder. You need to add a root folder to be able to add a favorite folder. To mark a folder as a favorite folder, open the root folder and ToDo
+Adding a favorite folder is also similar to bookmarking a folder. It allows you to easily access the contents of a folder. You need to add a root folder to be able to add a favorite folder.  There are two ways of adding a favorite folder. The first way is by clicking on the big "+" button, which adds folders. If the folder appears in subfolder of existing folder then it will add it as "favorite". The second way is by clicking on the small "+" button near the root folder in the list. By doing so, it will open the folder picker but you would already be in the selected root folder.
 
 Root folder vs Favorite folder
 ------------------------------
@@ -23,9 +23,34 @@ For example, let's say that you have a number of folders under your DCIM folder.
 
 View the contents of a root folder
 ----------------------------------
+To view the contents of a root folder, press the compass button located next to it. The root folder stores tags for all resource including resources located in subfolders so any changes in tags will be stored in the corresponding root folder.
+
 View the contents of a favorite folder
 --------------------------------------
+To view the contents of a favorite folder, press the compass button located next to it.
+
 Delete a root folder
 --------------------
+Currently under development
+
 Delete a favorite folder
 ------------------------
+Currently under development
+
+Back up a root folder
+--------------------
+To backup a root folder,  you can find it in the regular file browser, zip and send by email.
+
+Adding a tag
+--------------------
+Adding a tag is straight-forward.  You can do so by opening the particular resource you want to be tagged and tap the pen icon to select the ones that are relevant to your item. There are two pen icons at the moment. 
+
+Editing a tag
+--------------------
+To edit tags, click on the smaller pen icon near the resource
+
+Open resources in external editor
+--------------------
+To open resources in external editor, click on the bigger pen icon near the resource.
+
+
