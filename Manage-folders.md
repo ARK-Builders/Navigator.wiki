@@ -19,7 +19,7 @@ Root folder vs Favorite folder
 ------------------------------
 You might wonder what's the difference between a root folder and a favorite folder then. The difference is that root folders are the parent folders and favorite folders are their child folders. 
 
-For example, let's say that you have a number of folders under your DCIM folder. You are interested in some of those subfolders and not so interested in some of the other folders. In such a scenario, you could
+For example, let's say that you have a number of folders under your DCIM folder. You are interested in some of those subfolders and not so interested in some of the other folders.
 
 View the contents of a root folder
 ----------------------------------
